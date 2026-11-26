@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "Safras Bank",
+    "slug": "safras-bank",
+    "version": "1.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0A0805",
+    "plugins": [
+      ["expo-camera", { "cameraPermission": "O Safras Bank usa a câmera para ler boletos e fazer o reconhecimento facial.", "recordAudioAndroidPermission": false }]
+    ],
+    "android": {
+      "package": "com.safras.bank",
+      "adaptiveIcon": { "foregroundImage": "./assets/adaptive-icon.png", "backgroundColor": "#0A0805" }
+    }
+  }
+}
